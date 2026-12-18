@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mmore than a nut · The whole coconut, by Mezhukkattil Mills since 1976</title>
+<meta name="claude:search" content="A design concept website for a Kerala coconut brand by a 50-year-old coconut oil mill, shown as a private preview. Editorial chapters on the coconut tree, the people who work it, the mill's history, seven product collections, certifications and experience stores.">
+<meta name="description" content="mmore than a nut by Mezhukkattil Mills, Aluva. Food, oils, shell craft, coir and coconut wood. Fifty years of coconut, told in six chapters.">
+<link rel="icon" href="assets/logo-dark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4ede1;--paper:#faf6ef;--dark:#1b120b;--dark2:#271a10;--wood:#5a3a22;--gold:#b48d55;--gold2:#d8bf93;--ink:#241c16;--ink2:#6a5f54;--line:#e0d3bd;--dline:rgba(244,237,225,.14);
+  --fs:"Fraunces",Georgia,"Times New Roman",serif;--fb:"Figtree",-apple-system,"Helvetica Neue",Arial,sans-serif;--pad:clamp(20px,5vw,72px)
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16.5px/1.7 var(--fb);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.w{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3,.serif{font-family:var(--fs);font-weight:300;letter-spacing:-.015em;line-height:1.06}
+h2{font-size:clamp(36px,5vw,68px)}
+h2 em,h1 em{font-style:italic;color:var(--gold)}
+.kick{display:flex;align-items:center;gap:14px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.kick b{font-family:var(--fs);font-weight:400;font-size:15px;letter-spacing:0;text-transform:none;color:inherit;border:1px solid currentColor;border-radius:99px;width:34px;height:34px;display:grid;place-items:center;flex:none}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:540px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:15px;border-radius:999px;padding:14px 26px;transition:background .25s,color .25s}
+.btn.dk{background:var(--dark);color:var(--bg)}.btn.dk:hover{background:var(--wood)}
+.btn.lt{background:var(--bg);color:var(--dark)}.btn.lt:hover{background:#fff}
+.btn.ol{box-shadow:inset 0 0 0 1px currentColor}
+.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+section{padding:clamp(80px,11vw,140px) 0}
+.r{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.r.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}}
+
+/* top */
+.util{background:var(--dark);color:var(--gold2);font-size:12px;letter-spacing:.08em}
+.util .w{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px}
+.util span:last-child{opacity:.7}
+header{position:sticky;top:0;z-index:30;background:rgba(250,246,239,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:24px}
+.logo{width:110px;flex:none}.logo img{height:auto;object-fit:contain}
+nav{display:flex;gap:30px;font-size:14.5px;color:var(--ink2)}
+nav a{position:relative;padding:4px 0}nav a:hover{color:var(--ink)}
+nav a span{font-family:var(--fs);color:var(--gold);margin-right:6px;font-size:13px}
+header .btn{padding:11px 20px;font-size:14px}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(60px,8vw,100px)}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.hero h1{font-size:clamp(46px,6.6vw,100px)}
+.hero .lead{margin-top:26px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero .meta{display:flex;gap:34px;margin-top:48px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero .meta b{display:block;font-family:var(--fs);font-weight:300;font-size:36px;line-height:1;letter-spacing:-.02em}
+.hero .meta span{font-size:13px;color:var(--ink2)}
+.collage{position:relative;aspect-ratio:4/5}
+.collage .a{position:absolute;inset:0 0 14% 14%;border-radius:220px 220px 6px 6px;overflow:hidden}
+.collage .b{position:absolute;left:0;bottom:0;width:46%;aspect-ratio:1;border-radius:6px;overflow:hidden;border:8px solid var(--paper)}
+.seal{position:absolute;right:-10px;bottom:8%;width:132px;height:132px;border-radius:50%;background:var(--dark);color:var(--bg);display:grid;place-items:center;text-align:center;padding:16px;box-shadow:0 0 0 6px var(--paper)}
+.seal b{display:block;font-family:var(--fs);font-weight:400;font-size:30px;line-height:1;color:var(--gold2)}
+.seal span{display:block;font-size:10.5px;line-height:1.3;letter-spacing:.04em;margin-top:6px}
+
+/* supply strip */
+.supply{background:var(--dark);color:var(--bg);padding:26px 0}
+.supply .w{display:flex;align-items:center;gap:clamp(20px,4vw,56px)}
+.supply p{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);white-space:nowrap}
+.supply .row{flex:1;display:grid;grid-template-columns:repeat(6,1fr);gap:20px;align-items:center}
+.supply .row div{height:42px;display:flex;align-items:center;justify-content:center}
+.supply img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;opacity:.85}
+.supply .row span{font-family:var(--fs);font-size:20px;opacity:.85}
+
+/* chapters index */
+.index{padding:0;border-bottom:1px solid var(--line)}
+.index .w{display:grid;grid-template-columns:repeat(6,1fr)}
+.index a{padding:22px 18px 22px 0;border-right:1px solid var(--line);display:block}
+.index a+a{padding-left:18px}
+.index a:last-child{border-right:0}
+.index small{font-family:var(--fs);color:var(--gold);font-size:14px}
+.index span{display:block;font-family:var(--fs);font-size:20px;margin-top:2px}
+.index a:hover span{color:var(--wood)}
+
+/* I tree */
+.tree{background:var(--dark);color:var(--bg);padding:0}
+.tree .g{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.tree .pic{position:relative}
+.tree .pic img{position:absolute;inset:0}
+.tree .pic figcaption{position:absolute;left:var(--pad);bottom:28px;right:20px;font-size:13px;color:var(--gold2)}
+.tree .txt{padding:clamp(70px,9vw,120px) var(--pad)}
+.tree .lead{color:#c9b99f}
+.parts{list-style:none;margin-top:40px;border-top:1px solid var(--dline)}
+.parts li{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--dline)}
+.parts i{font-family:var(--fs);font-style:normal;color:var(--gold);font-size:16px;padding-top:4px}
+.parts h3{font-size:24px}
+.parts p{font-size:14.5px;color:#c9b99f;margin-top:4px}
+
+/* II hands */
+.hands .top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.hgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:clamp(14px,1.6vw,22px);align-items:start}
+.hgrid figure .im{overflow:hidden;border-radius:6px}
+.hgrid figure:nth-child(1) .im{aspect-ratio:4/5}
+.hgrid figure:nth-child(2) .im{aspect-ratio:3/4;margin-top:clamp(40px,6vw,90px)}
+.hgrid figure:nth-child(3) .im{aspect-ratio:3/4}
+figcaption{font-size:13.5px;color:var(--ink2);margin-top:12px;line-height:1.5}
+figcaption b{display:block;font-family:var(--fs);font-weight:400;font-size:19px;color:var(--ink);margin-bottom:2px}
+.pull{margin-top:clamp(50px,7vw,90px);display:grid;grid-template-columns:1fr 2fr;gap:30px;align-items:start;border-top:1px solid var(--line);padding-top:34px}
+.pull p.q{font-family:var(--fs);font-weight:300;font-size:clamp(26px,3.2vw,44px);line-height:1.2}
+.pull p.q em{color:var(--gold)}
+
+/* III mill */
+.mill{background:var(--bg)}
+.mill .top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.mill .txt p{color:var(--ink2)}
+.mill .txt p+p{margin-top:1em}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(50px,6vw,80px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{padding:30px 22px 28px 0}
+.nums div+div{padding-left:22px;border-left:1px solid var(--line)}
+.nums b{display:block;font-family:var(--fs);font-weight:300;font-size:clamp(40px,4.6vw,64px);line-height:1;letter-spacing:-.03em;color:var(--wood)}
+.nums span{display:block;font-size:13.5px;color:var(--ink2);margin-top:10px;line-height:1.45}
+.tlhead{display:flex;justify-content:space-between;align-items:end;margin-top:clamp(60px,7vw,90px);margin-bottom:24px;gap:20px}
+.tlhead h3{font-size:clamp(26px,2.6vw,36px)}
+.arr{display:flex;gap:8px}
+.arr button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);background:none;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.arr button:hover{background:var(--ink);color:var(--bg)}
+.arr svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.tl{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.tl::-webkit-scrollbar{display:none}
+.yr{flex:0 0 calc((100% - 48px)/4);scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 24px 28px;display:flex;flex-direction:column;min-height:250px}
+.yr b{font-family:var(--fs);font-weight:300;font-size:46px;line-height:1;color:var(--wood);letter-spacing:-.03em}
+.yr h4{font-family:var(--fs);font-weight:400;font-size:21px;line-height:1.25;margin-top:auto;padding-top:26px}
+.yr p{font-size:14px;color:var(--ink2);margin-top:6px;line-height:1.5}
+.yr.hl{background:var(--dark);border-color:var(--dark);color:var(--bg)}
+.yr.hl b{color:var(--gold2)}.yr.hl p{color:#c9b99f}
+
+/* IV collections */
+.col .top{display:flex;justify-content:space-between;align-items:end;gap:24px 60px;flex-wrap:wrap;margin-bottom:clamp(36px,4vw,56px)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(200px,22vw,300px);gap:clamp(12px,1.4vw,18px)}
+.tile{position:relative;overflow:hidden;border-radius:8px;color:var(--bg);display:block;background:#3a2a1c}
+.tile img{position:absolute;inset:0;transition:transform 1.2s ease}
+.tile:hover img{transform:scale(1.04)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,0) 40%,rgba(20,12,6,.82) 100%)}
+.tile .t{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:clamp(16px,2vw,26px)}
+.tile small{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2)}
+.tile h3{font-size:clamp(22px,2.2vw,32px);margin-top:4px}
+.tile p{font-size:13.5px;color:#e4d7c2;margin-top:4px;max-width:44ch;line-height:1.5}
+.t1{grid-column:span 2;grid-row:span 2}
+.t2{grid-column:span 2}
+.t6{grid-column:span 2}
+.prana{margin-top:clamp(50px,6vw,80px);display:grid;grid-template-columns:1fr 2fr;gap:clamp(30px,5vw,70px);align-items:center;padding:clamp(28px,4vw,48px);background:var(--bg);border-radius:10px}
+.prana h3{font-size:clamp(28px,3vw,40px)}
+.prana p{color:var(--ink2);margin-top:10px;font-size:15.5px}
+.packs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.packs div{background:#fff;border-radius:8px;overflow:hidden}
+.packs img{aspect-ratio:1;height:auto}
+.packs span{display:block;font-size:13px;padding:10px 12px;border-top:1px solid var(--line)}
+
+/* V recognition */
+.rec{background:var(--dark);color:var(--bg)}
+.rec .top{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:end;margin-bottom:clamp(40px,5vw,60px)}
+.rec .lead{color:#c9b99f}
+.cg{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cc{background:var(--bg);color:var(--ink);border-radius:8px;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;text-align:center}
+.cc .lg{width:70%;height:50%;display:flex;align-items:center;justify-content:center}
+.cc img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.cc span{font-size:12px;color:var(--ink2);line-height:1.3}
+.awards{margin-top:clamp(50px,6vw,80px);display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--dline)}
+.aw{padding:26px 26px 26px 0;border-bottom:1px solid var(--dline)}
+.aw:not(:nth-child(3n+1)){padding-left:26px;border-left:1px solid var(--dline)}
+.aw small{font-family:var(--fs);color:var(--gold);font-size:15px}
+.aw h4{font-family:var(--fs);font-weight:400;font-size:21px;line-height:1.3;margin-top:6px}
+.aw p{font-size:13.5px;color:#c9b99f;margin-top:4px}
+
+/* VI stores */
+.stores .g{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(30px,5vw,70px);align-items:stretch}
+.stores .big{position:relative;border-radius:8px;overflow:hidden;min-height:520px}
+.stores .big img{position:absolute;inset:0}
+.stores .big .tag{position:absolute;left:20px;top:20px;background:var(--paper);border-radius:99px;padding:7px 14px;font-size:12.5px;font-weight:600;display:flex;align-items:center;gap:8px}
+.stores .big .tag i{width:8px;height:8px;border-radius:50%;background:#4e7a3a}
+.slist{display:flex;flex-direction:column}
+.slist .lead{margin:18px 0 30px}
+.st{display:grid;grid-template-columns:70px 1fr auto;gap:16px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.st:last-child{border-bottom:1px solid var(--line)}
+.st b{font-family:var(--fs);font-weight:300;font-size:34px;color:var(--wood);line-height:1}
+.st h4{font-family:var(--fs);font-weight:400;font-size:21px}
+.st p{font-size:13.5px;color:var(--ink2)}
+.st em{font-style:normal;font-size:12px;font-weight:600;padding:5px 11px;border-radius:99px;white-space:nowrap}
+.st .open{background:#e3ecd9;color:#3b5a2a}
+.st .soon{background:var(--bg);color:var(--ink2)}
+
+/* partner */
+.partner{position:relative;color:var(--bg);overflow:hidden;padding:clamp(100px,13vw,170px) 0}
+.partner>img{position:absolute;inset:0}
+.partner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,6,.9) 0%,rgba(20,12,6,.72) 55%,rgba(20,12,6,.45) 100%)}
+.partner .w{position:relative;z-index:2}
+.partner h2{max-width:14ch}
+.pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(40px,5vw,60px);max-width:1000px}
+.pc{border:1px solid rgba(244,237,225,.25);border-radius:8px;padding:24px;background:rgba(20,12,6,.35)}
+.pc h4{font-family:var(--fs);font-weight:400;font-size:22px}
+.pc p{font-size:14px;color:#d9ccb6;margin-top:6px}
+.partner .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+
+footer{background:var(--dark);color:#a8977f;font-size:14px;padding:clamp(60px,7vw,80px) 0 30px}
+footer .g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+footer img.logo{width:130px;height:auto;object-fit:contain;margin-bottom:16px}
+footer h5{font-family:var(--fs);font-weight:400;font-size:17px;color:var(--bg);margin-bottom:12px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--bg)}
+footer .legal{margin-top:50px;padding-top:20px;border-top:1px solid var(--dline);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px}
+
+@media (max-width:1080px){
+  nav{display:none}
+  .index .w{grid-template-columns:repeat(3,1fr)}
+  .index a:nth-child(3){border-right:0}
+  .index a:nth-child(4){padding-left:0}
+  .index a:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .yr{flex-basis:calc((100% - 16px)/2)}
+  .cg{grid-template-columns:repeat(4,1fr)}
+  .supply .row{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:800px){
+  .util span:last-child{display:none}
+  .hero .w,.hands .top,.mill .top,.rec .top,.stores .g,.prana,.pull{grid-template-columns:1fr}
+  .hero .w{gap:44px}
+  .collage{max-width:460px;width:100%;margin:0 auto}
+  .seal{width:112px;height:112px;right:0}.seal b{font-size:26px}.seal span{font-size:9.5px}
+  .supply .w{flex-direction:column;align-items:stretch;gap:16px}
+  .supply p{text-align:center}
+  .index .w{grid-template-columns:repeat(2,1fr)}
+  .index a,.index a+a{padding:16px 12px 16px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .index a:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  .index a:nth-last-child(-n+2){border-bottom:0}
+  .index span{font-size:17px}
+  .tree .g{grid-template-columns:1fr;min-height:0}
+  .tree .pic{height:60vh}
+  .hgrid{grid-template-columns:1fr 1fr}
+  .hgrid figure:nth-child(1){grid-column:span 2}
+  .hgrid figure:nth-child(1) .im{aspect-ratio:4/3}
+  .hgrid figure:nth-child(2) .im{margin-top:0}
+  .nums{grid-template-columns:1fr 1fr}
+  .nums div,.nums div+div{padding:22px 16px 20px 0;border-left:0}
+  .nums div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+  .nums div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .yr{flex-basis:82%}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .t1{grid-column:span 2;grid-row:span 2}
+  .t2,.t6{grid-column:span 2}
+  .tile p{display:none}
+  .tile small{font-size:10px;letter-spacing:.12em}
+  .tile h3{font-size:20px}
+  .packs{grid-template-columns:1fr 1fr}
+  .cg{grid-template-columns:repeat(3,1fr);gap:8px}
+  .cc{padding:10px;gap:6px}.cc span{font-size:11px}
+  .awards{grid-template-columns:1fr}
+  .aw,.aw:not(:nth-child(3n+1)){padding:22px 0;border-left:0}
+  .stores .big{min-height:360px}
+  .pcards{grid-template-columns:1fr}
+  footer .g{grid-template-columns:1fr 1fr}
+  footer .g>div:first-child{grid-column:span 2}
+}
+</style>
+</head>
+<body>
+<div class="util"><div class="w"><span>Mezhukkattil Mills · Est. 1976 · Aluva, Kerala</span><span>Design concept · not the official website</span></div></div>
+<header><div class="w">
+  <a class="logo" href="#top" aria-label="mmore than a nut, home"><img src="assets/logo-dark.png" alt="mmore than a nut"></a>
+  <nav><a href="#tree"><span>I</span>The tree</a><a href="#hands"><span>II</span>The hands</a><a href="#mill"><span>III</span>The mill</a><a href="#collections"><span>IV</span>Collections</a><a href="#recognition"><span>V</span>Recognition</a><a href="#stores"><span>VI</span>Stores</a></nav>
+  <a class="btn dk" href="#partner">Partner with us</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w">
+  <div>
+    <div class="kick">Since 1976 · Aluva, Kerala</div>
+    <h1>The whole coconut, <em>honoured.</em></h1>
+    <p class="lead">mmore than a nut is the coconut brand of Mezhukkattil Mills. Food, oils, shell craft, coir and coconut wood, made from every part of the tree by a mill with fifty years behind it.</p>
+    <div class="ctas"><a class="btn dk" href="#collections">Explore the collections <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn ol" href="#mill">Our 50-year story</a></div>
+    <div class="meta"><div><b>1976</b><span>Founded in Aluva</span></div><div><b>7</b><span>Collections, one tree</span></div><div><b>12</b><span>Certifications and awards</span></div></div>
+  </div>
+  <div class="collage">
+    <div class="a"><img src="assets/lamps.jpg" alt="Coconut shell lamps and bowls on a lit arched shelf"></div>
+    <div class="b"><img src="assets/jewel.jpg" alt="Coconut shell jewellery on a wooden display"></div>
+    <div class="seal"><div><b>1st</b><span>BIS-certified coconut oil in India</span></div></div>
+  </div>
+</div></section>
+
+<div class="supply"><div class="w">
+  <p>Trusted by</p>
+  <div class="row">
+    <div><img src="assets/partners/lulu.png" alt="Lulu"></div>
+    <div><img src="assets/partners/eastern.png" alt="Eastern"></div>
+    <div><img src="assets/partners/wipro.png" alt="Wipro"></div>
+    <div><img src="assets/partners/marico.png" alt="Marico"></div>
+    <div><img src="assets/partners/dabur.png" alt="Dabur"></div>
+    <div><span>Unilever</span></div>
+  </div>
+</div></div>
+
+<div class="index"><div class="w">
+  <a href="#tree"><small>I</small><span>The tree</span></a>
+  <a href="#hands"><small>II</small><span>The hands</span></a>
+  <a href="#mill"><small>III</small><span>The mill</span></a>
+  <a href="#collections"><small>IV</small><span>The collections</span></a>
+  <a href="#recognition"><small>V</small><span>Recognition</span></a>
+  <a href="#stores"><small>VI</small><span>The stores</span></a>
+</div></div>
+
+<section id="tree" class="tree"><div class="g">
+  <figure class="pic"><img src="assets/palm.jpg" alt="Looking up into the crown of a coconut palm"><figcaption>Kalpavriksha, the tree that gives everything.</figcaption></figure>
+  <div class="txt">
+    <div class="kick r"><b>I</b>The tree</div>
+    <h2 class="r">Nothing on the palm <em>goes to waste.</em></h2>
+    <p class="lead r" style="margin-top:22px">Keralites have lived alongside the coconut palm for centuries and found a use for every part of it. mmore than a nut is built on the same idea.</p>
+    <ul class="parts">
+      <li class="r"><i>01</i><div><h3>The kernel</h3><p>Coconut oil, virgin coconut oil, butter, milk powder, paste and flour.</p></div></li>
+      <li class="r"><i>02</i><div><h3>The water and sap</h3><p>Coconut sugar, nata de coco and drinks.</p></div></li>
+      <li class="r"><i>03</i><div><h3>The shell</h3><p>Lamps, bowls, ladles, jewellery, mosaic and cladding tiles.</p></div></li>
+      <li class="r"><i>04</i><div><h3>The husk</h3><p>Coir mats, pots, hanging baskets, rope and geotextile.</p></div></li>
+      <li class="r"><i>05</i><div><h3>The leaves</h3><p>Woven baskets, roofing, brooms and coconut sheath.</p></div></li>
+      <li class="r"><i>06</i><div><h3>The trunk and stalks</h3><p>Cutting boards, flooring, floor tiles and petiole panels.</p></div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="hands" class="hands"><div class="w">
+  <div class="top">
+    <div><div class="kick r"><b>II</b>The hands</div><h2 class="r">Skill passed down, <em>not automated.</em></h2></div>
+    <p class="lead r">Before any coconut reaches our mill, it passes through the hands of climbers, dehuskers and coir spinners. Their craft is the real origin of everything we make.</p>
+  </div>
+  <div class="hgrid">
+    <figure class="r"><div class="im"><img src="assets/climb.jpg" alt="A climber's hands and feet on a palm, coir rope around the ankles"></div><figcaption><b>The climber</b>Up the palm with a loop of coir rope around the feet, as it has been done for generations.</figcaption></figure>
+    <figure class="r"><div class="im"><img src="assets/husk.jpg" alt="Husking a coconut on an iron spike"></div><figcaption><b>The dehusker</b>One push on the iron spike frees the fibre that becomes coir.</figcaption></figure>
+    <figure class="r"><div class="im"><img src="assets/kernel.jpg" alt="A coconut split open"></div><figcaption><b>The kernel</b>Opened, dried and sent to the mill to be pressed.</figcaption></figure>
+  </div>
+  <div class="pull r"><div class="kick" style="margin:0">From palm to pouch</div><p class="q">Harvested by hand, husked by hand, then pressed and refined at our mill <em>without chemicals</em>, using a method registered with Intellectual Property India.</p></div>
+</div></section>
+
+<section id="mill" class="mill"><div class="w">
+  <div class="top">
+    <div><div class="kick r"><b>III</b>The mill</div><h2 class="r">Fifty years in <em>other people's kitchens.</em></h2></div>
+    <div class="txt r">
+      <p class="lead">Mezhukkattil Mills began in 1976, pressing coconut oil and trading copra for other businesses.</p>
+      <p>For decades our oil reached homes under other companies' names. We supplied retailers and brands, then multinational clients and export markets. Along the way we registered four coconut processing inventions, and in 2021 our own oil, mmo prana, became the first coconut oil in India certified by the Bureau of Indian Standards.</p>
+      <p>mmore than a nut is the next chapter: everything we have learned about the coconut, under one name.</p>
+    </div>
+  </div>
+  <div class="nums">
+    <div class="r"><b>50</b><span>Years of coconut, 1976 to today</span></div>
+    <div class="r"><b>1st</b><span>BIS-certified coconut oil in India</span></div>
+    <div class="r"><b>4</b><span>Inventions registered with IP India</span></div>
+    <div class="r"><b>4&times;</b><span>National Export Excellence Award, 2020–24</span></div>
+  </div>
+  <div class="tlhead"><h3>Milestones</h3><div class="arr"><button id="tlp" aria-label="Earlier"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="tln" aria-label="Later"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <div class="tl" id="tl">
+    <div class="yr"><b>1976</b><h4>Mezhukkattil Mills is founded</h4><p>Coconut oil extraction and copra trading for business customers.</p></div>
+    <div class="yr"><b>1996</b><h4>The mill is rebuilt</h4><p>New machinery. Vegetarian, Halal and organic certifications.</p></div>
+    <div class="yr"><b>2011</b><h4>Private label begins</h4><p>Coconut oil for multinational clients in export markets.</p></div>
+    <div class="yr"><b>2018</b><h4>Star Export House</h4><p>Recognised by the Government of India.</p></div>
+    <div class="yr"><b>2021</b><h4>India's first BIS-certified coconut oil</h4><p>Licensed by the Bureau of Indian Standards.</p></div>
+    <div class="yr"><b>2022</b><h4>Two packaging awards</h4><p>The Economic Times Polymers Award and the HP Inspiration Award.</p></div>
+    <div class="yr"><b>2023</b><h4>National export gold</h4><p>Innovative Coconut Product Export Award 2022–23.</p></div>
+    <div class="yr"><b>2024</b><h4>FICCI Made in Kerala</h4><p>Winner in food processing. AEO Tier II and FSSC 22000 certified.</p></div>
+    <div class="yr hl"><b>2025</b><h4>mmore than a nut</h4><p>A brand for the whole coconut tree, and the first experience store.</p></div>
+  </div>
+</div></section>
+
+<section id="collections" class="col"><div class="w">
+  <div class="top">
+    <div><div class="kick r"><b>IV</b>The collections</div><h2 class="r">Seven collections, <em>one tree.</em></h2></div>
+    <p class="lead r">From the kitchen to the floor beneath your feet. Every mmore than a nut product starts as part of a coconut palm.</p>
+  </div>
+  <div class="bento">
+    <a class="tile t1 r" href="#partner"><img src="assets/food.jpg" alt="Coconut foods on an arched shelf"><div class="t"><small>From the kernel and sap</small><h3>Food and oils</h3><p>Coconut oil, virgin coconut oil, butter, milk powder, paste, flour, coconut sugar and nata de coco.</p></div></a>
+    <a class="tile t2 r" href="#partner"><img src="assets/lamps.jpg" alt="Coconut shell lamps"><div class="t"><small>From the shell</small><h3>Lamps and home decor</h3><p>Hand-drilled shell lamps, bowls, cups and jars.</p></div></a>
+    <a class="tile r" href="#partner"><img src="assets/spoons.jpg" alt="Shell ladles and coconut wood boards"><div class="t"><small>Shell and trunk</small><h3>Kitchen</h3></div></a>
+    <a class="tile r" href="#partner"><img src="assets/jewel.jpg" alt="Coconut shell jewellery"><div class="t"><small>From the shell</small><h3>Jewellery</h3></div></a>
+    <a class="tile r" href="#partner"><img src="assets/coir.jpg" alt="Coir pots and doormats"><div class="t"><small>From the husk</small><h3>Coir and garden</h3></div></a>
+    <a class="tile r" href="#partner"><img src="assets/palm.jpg" alt="Coconut palm leaves"><div class="t"><small>From the leaves</small><h3>Woven by hand</h3></div></a>
+    <a class="tile t6 r" href="#partner"><img src="assets/walk3.jpg" alt="Shell mosaic counters and coconut wood floor"><div class="t"><small>Shell, trunk and leaves</small><h3>Building and interiors</h3><p>Shell mosaic and cladding tiles, coconut wood flooring, petiole panels and roofing.</p></div></a>
+  </div>
+  <div class="prana r">
+    <div><div class="kick" style="margin-bottom:12px">From our kitchen</div><h3 class="serif">mmo prana</h3><p>Our coconut oil brand, and India's first BIS-certified coconut oil. Part of the Food and oils collection.</p></div>
+    <div class="packs">
+      <div><img src="assets/pk-oil.jpg" alt="mmo prana coconut oil"><span>Coconut oil</span></div>
+      <div><img src="assets/pk-vco.jpg" alt="mmo prana virgin coconut oil"><span>Virgin coconut oil</span></div>
+      <div><img src="assets/pk-powder.jpg" alt="mmo prana coconut milk powder"><span>Coconut milk powder</span></div>
+      <div><img src="assets/pk-paste.jpg" alt="mmo prana coconut paste"><span>Coconut paste</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="recognition" class="rec"><div class="w">
+  <div class="top">
+    <div><div class="kick r"><b>V</b>Recognition</div><h2 class="r">Checked by the people <em>who check.</em></h2></div>
+    <p class="lead r">Standards bodies, export councils and industry juries have reviewed our work. These are the marks we carry.</p>
+  </div>
+  <div class="cg">
+    <div class="cc r"><div class="lg"><img src="assets/certs/fda.png" alt=""></div><span>US FDA</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/bis.png" alt=""></div><span>BIS</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/fssc.png" alt=""></div><span>FSSC 22000</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/aeo.png" alt=""></div><span>AEO Tier II</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/eic.png" alt=""></div><span>Export Inspection Council</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/ipindia.png" alt=""></div><span>IP India</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/halal.png" alt=""></div><span>Halal</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/organic.png" alt=""></div><span>Organic</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/veg.png" alt=""></div><span>Vegetarian</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/ficci.png" alt=""></div><span>FICCI</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/et.png" alt=""></div><span>ET Polymers</span></div>
+    <div class="cc r"><div class="lg"><img src="assets/certs/hp.png" alt=""></div><span>HP Inspiration</span></div>
+  </div>
+  <div class="awards">
+    <div class="aw r"><small>2020–24</small><h4>National Export Excellence Award</h4><p>Four consecutive years.</p></div>
+    <div class="aw r"><small>2023</small><h4>National Innovative Coconut Product Export Award</h4><p>Gold, 2022–23.</p></div>
+    <div class="aw r"><small>2024</small><h4>FICCI Made in Kerala Award</h4><p>Winner, food processing.</p></div>
+    <div class="aw r"><small>2022</small><h4>The Economic Times Polymers Award</h4><p>For coconut paste packaging.</p></div>
+    <div class="aw r"><small>2022</small><h4>HP Inspiration Award</h4><p>Best flexible packaging, HP Digital Print.</p></div>
+    <div class="aw r"><small>2018</small><h4>Star Export House</h4><p>Government of India.</p></div>
+  </div>
+</div></section>
+
+<section id="stores" class="stores"><div class="w g">
+  <div class="big r"><img src="assets/walk1.jpg" alt="The first mmore than a nut experience store in Aluva"><span class="tag"><i></i>Now open · Aluva</span></div>
+  <div class="slist">
+    <div class="kick r"><b>VI</b>The stores</div>
+    <h2 class="r">Experience stores, <em>coming to you.</em></h2>
+    <p class="lead r">Places to see, touch and taste the whole coconut tree. The first is open at our mill in Aluva. More are on the way.</p>
+    <div class="st r"><b>01</b><div><h4>Aluva, Kerala</h4><p>At Mezhukkattil Mills</p></div><em class="open">Open</em></div>
+    <div class="st r"><b>02</b><div><h4>Next experience store</h4><p>Location to be announced</p></div><em class="soon">Coming soon</em></div>
+    <div class="st r"><b>03</b><div><h4>Next experience store</h4><p>Location to be announced</p></div><em class="soon">Coming soon</em></div>
+  </div>
+</div></section>
+
+<section id="partner" class="partner">
+  <img src="assets/walk3.jpg" alt="">
+  <div class="w">
+    <div class="kick r" style="color:var(--gold2)">Partner with us</div>
+    <h2 class="r">Bring the whole coconut <em>to your market.</em></h2>
+    <div class="pcards">
+      <div class="pc r"><h4>Retail and distribution</h4><p>Stock mmore than a nut collections in your stores.</p></div>
+      <div class="pc r"><h4>Export and private label</h4><p>Coconut oil and coconut products, made to your specification.</p></div>
+      <div class="pc r"><h4>Experience stores</h4><p>Talk to us about where the next store should open.</p></div>
+    </div>
+    <div class="ctas r"><a class="btn lt" href="tel:+919995777432">Call +91 99957 77432</a><a class="btn ol" href="https://mezhukkattil.com" target="_blank" rel="noopener">Mezhukkattil Mills</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="w">
+  <div class="g">
+    <div><img class="logo" src="assets/logo-light.png" alt="mmore than a nut"><p>The coconut brand of Mezhukkattil Mills, Aluva, Kerala. Since 1976.</p></div>
+    <div><h5>Chapters</h5><ul><li><a href="#tree">The tree</a></li><li><a href="#hands">The hands</a></li><li><a href="#mill">The mill</a></li></ul></div>
+    <div><h5>Explore</h5><ul><li><a href="#collections">Collections</a></li><li><a href="#recognition">Recognition</a></li><li><a href="#stores">Stores</a></li></ul></div>
+    <div><h5>Contact</h5><ul><li>+91 99957 77432</li><li>Aluva, Kochi, Kerala</li><li><a href="https://mezhukkattil.com" target="_blank" rel="noopener">mezhukkattil.com</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Mezhukkattil Mills</span><span>Made in Kerala</span></div>
+</div></footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.r');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});}
+  else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)});}
+  var tl=document.getElementById('tl');
+  function step(d){var c=tl.querySelector('.yr');tl.scrollBy({left:d*(c.offsetWidth+16),behavior:'smooth'})}
+  document.getElementById('tlp').onclick=function(){step(-1)};
+  document.getElementById('tln').onclick=function(){step(1)};
+})();
+</script>
+</body>
+</html>
